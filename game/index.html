@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Starlight Salvage — pilot the survey ship Kestrel-9, chart five planets and two derelict stations, mine ore and return home before the fuel runs out.">
+<link rel="icon" href="data:,">
+<title>Starlight Salvage — a space exploration game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #04060f;
+  }
+  #stage {
+    position: fixed;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  #sr-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  #help {
+    position: fixed;
+    left: 12px;
+    bottom: 10px;
+    color: #8fa3c8;
+    font: 12px/1.5 "Segoe UI", system-ui, sans-serif;
+    text-shadow: 0 1px 2px #000;
+    pointer-events: none;
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" aria-label="Starlight Salvage: pilot the survey ship Kestrel-9, visit five planets and two derelict stations, mine ore and return home"></canvas>
+<p id="sr-status" role="status" aria-live="polite"></p>
+<div id="help">WASD / arrows — thrust &amp; steer &nbsp;·&nbsp; E — scan / dock / mine &nbsp;·&nbsp; M — sector map &nbsp;·&nbsp; Click — set waypoint</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
