@@ -1,5 +1,8 @@
 # Starlight Salvage
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/danzzkeceh4-bit/makefun-best-space-exploration-game-20261204-1200/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/danzzkeceh4-bit/makefun-best-space-exploration-game-20261204-1200/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 [![License: MIT](https://img.shields.io/github/license/danzzkeceh4-bit/makefun-best-space-exploration-game-20261204-1200)](LICENSE)
 [![Repo size](https://img.shields.io/github/repo-size/danzzkeceh4-bit/makefun-best-space-exploration-game-20261204-1200)](https://github.com/danzzkeceh4-bit/makefun-best-space-exploration-game-20261204-1200)
 [![Last commit](https://img.shields.io/github/last-commit/danzzkeceh4-bit/makefun-best-space-exploration-game-20261204-1200)](https://github.com/danzzkeceh4-bit/makefun-best-space-exploration-game-20261204-1200/commits)
